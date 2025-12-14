@@ -1,0 +1,34 @@
+# --- IntelliJ IDEA ---
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# --- NetBeans ---
+/nbproject/private/
+/nbproject/Makefile-*.mk
+/nbproject/Package-*.bash
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+.nb-gradle/
+
+# --- VS Code ---
+.vscode/
+
+# --- Archivos compilados de Java y Logs ---
+*.class
+*.log
+*.jar
+*.war
+
+# --- Build Tools (Maven/Gradle) ---
+target/
+build/
+.gradle/
+
+# --- Sistema Operativo (Basura de Mac/Windows) ---
+.DS_Store
+Thumbs.db
